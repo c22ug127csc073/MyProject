@@ -1,0 +1,75 @@
+body{
+  position:absolute;/*compulsary*/
+  top:50%;
+  left:50%; 
+  transform: translate(-60%,-70%); /*correct center align*/
+  text-align: center;
+}
+.flip-card{
+  width:490px;       /*card size*/
+  height: 404px;
+  perspective:1000; /*left to right rotate*/
+}
+.title{
+	font-size:90px;
+   -webkit-text-fill-color:transparent;
+   background-image:url(flag.html);
+   -webkit-background-clip:text;
+   font-family:geneva;
+   -webkit-box-reflect:below -2px linear-gradient(transparent,black);
+}
+ .title-1{
+   font-size:90px;
+   -webkit-text-fill-color:transparent;
+   background-image:url(flag.html);
+   -webkit-background-clip:text;
+   font-family:italic;
+}
+.flip-card-inner{
+  position:relative;
+  width: 150%;                  /*box size*/
+  height:150%;
+  transition: transform 0.9s;   /*speed control*/
+  transform-style:preserve-3d ; /*card 3d style*/
+ }
+.flip-card:hover .flip-card-inner{
+  transform: rotateY(180deg);  /*y using left to right*/
+ }
+.flip-card-front,.flip-card-back{
+  box-shadow: 0 8px 14px rgb(204, 159, 159); /*shadow */
+  position:absolute;
+ -webkit-backface-visibility: hidden; /*font back letters adjus*/
+  backface-visibility: hidden;
+  width: 100%;
+  height: 100%;
+  border: 2px solid coral;
+  border-radius: 16px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.flip-card-front{
+  background: linear-gradient(orange,white,green);
+  color:coral;
+ }
+.flip-card-back{
+   background: linear-gradient(orange,white,green);
+   transform: rotateY(180deg);
+}
+p{
+   font-family:Arial Narrow;
+   font-size:23px;
+   font-weight:bold;
+  }
+.flip-card-back img{
+  margin: 0 auto;       /*image center*/
+  font-family:courier;
+  font-size:40px;
+}
+img:hover{
+opacity:0.3;
+}
+	
+	
+	
+	
